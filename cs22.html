@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <style>
+    *{
+        box-sizing: border-box;
+    }
+    .img-container{
+        float: left;
+        width: 33.33%;
+        padding: 8px;
+    }
+    .img-container img{
+        width: 100%;
+        border-radius: 8px;
+    }
+    .clearfix::after{
+        content: "";
+        clear: both;
+        display: table;
+    }
+   </style>
+</head>
+<body>
+
+    <h1>AIT</h1>
+    <p>AitGallery  --Floating images using<code> float</code> and<code> clearfix:</code></p>
+   
+    <div class="clearfix">
+      <div class="img-container">
+        <img src="" alt="with ">
+        <p style="text-align: center;">Me</p>
+      </div> 
+      <div class="img-container">
+        <img src="" alt="MY">
+        <p style="text-align: center;">MY</p>
+      </div>
+      <div class="img-container">
+        <img src="" alt="Friend">
+        <p style="text-align: center;"> Friend</p>
+      </div>
+    </div>
+    <p><strong>Note:</strong><code>box-sizing</code>
+    ensure padding doesn't break layout.<code>.clearfix keeps the container from collapsing due to floated elements.</code>
+</p>
+    
+</body>
+</html>
